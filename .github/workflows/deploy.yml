@@ -45,7 +45,7 @@ jobs:
         env:
           ROLLBACK: ${{ github.event_name == 'workflow_dispatch' }}
         run: bash scripts/publicar.sh preparar
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: state/public
       - uses: actions/deploy-pages@v4
