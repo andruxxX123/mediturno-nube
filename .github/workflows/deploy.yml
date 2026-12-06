@@ -33,7 +33,7 @@ jobs:
       name: ${{ github.ref_name == 'main' && 'production' || 'staging' }}
       url: ${{ github.ref_name == 'main' && 'https://andruxxx123.github.io/mediturno-nube/' || 'https://andruxxx123.github.io/mediturno-nube/staging/' }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - if: github.event_name == 'push'
