@@ -48,7 +48,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: state/public
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5
       - name: Verificar salud, versión y URL antes de registrar la publicación
         run: bash scripts/publicar.sh verificar
 
